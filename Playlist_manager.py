@@ -1,6 +1,6 @@
 def add_song(playlist):
    while True:  
-      x=[]
+     
       add_song=input("What is song name?_____")
     
       if len(add_song)<15 and add_song.strip():
@@ -82,7 +82,7 @@ def playlist_manager():
                 "5.Show first .   "
                 "6.Show all.  "
                 "0.Quit.________  ")
-     good_option=float(option)
+     good_option=int(option)
      if good_option==1:
       add_song(playlist)
 
